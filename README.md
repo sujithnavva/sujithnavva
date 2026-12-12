@@ -1,89 +1,137 @@
-<<<<<<< HEAD
-## Hi there 👋
+<div align="center">
 
-<!--
-**sujithnavva/sujithnavva** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="./assets/banner.svg" alt="Sujith Kumar Navva — Cybersecurity Remediation Engineer @ IBM" width="900"/>
 
-Here are some ideas to get you started:
+<img src="./assets/typing.svg" alt="containment, recovery, remediation" width="900"/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-=======
-# Getting Started with Create React App
+[![Portfolio](https://img.shields.io/badge/Portfolio-sujithnavva.github.io-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sujithnavva.github.io/sujith.me/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-sujith--kumar--navva-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sujith-kumar-navva)
+[![Email](https://img.shields.io/badge/Email-kumarsujith565%40gmail.com-34d399?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kumarsujith565@gmail.com)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+</div>
 
-## Available Scripts
+```console
+$ whoami
+sujith.kumar.navva — builder turned defender
 
-In the project directory, you can run:
+$ cat mission.txt
+I started out shipping banking apps people trusted with their money.
+Then I switched sides of the table to protect the systems behind them.
+Knowing how software is built is my edge in knowing where it breaks.
 
-### `npm start`
+$ ./status --now
+[●] Cybersecurity Remediation Engineer @ IBM · Singapore
+    containment · recovery · post-incident remediation · threat modeling
+```
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## 📟 SOC Dashboard — impact so far
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+| Signal | Reading | Where |
+|---|---|---|
+| 🛰️ Endpoints under XDR | **1,000+** rolled out as project manager | NETS |
+| ⏱️ Mean-time-to-detect | **−60%** after Trend Micro Vision One | NETS |
+| 📡 SIEM continuity | **100%** through a critical LogRhythm failure & recovery | NETS |
+| 🔐 Privileged access | BeyondTrust PAM + **dual-control** on servers & cloud | NETS |
+| ☁️ PII discovery | AWS Macie across enterprise S3 | NETS |
+| 🤖 Automation | Python/Java compliance & patch auditing → **+30%** efficiency | NETS |
+| 🏦 Banking apps shipped | Internet & Mobile Banking, Cards & Cashline | DBS |
 
-### `npm test`
+## 🧭 Journey
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+```text
+DBS Bank ──────► NETS ──────► IBM            NTU
+builder          defender      remediation    MSc Cybersecurity
+2022–2024        2025–2026     2026–Present   2024–2026
+React/TypeScript XDR·SIEM·PAM  containment    + AWS Security
+→ AppSec         payments      & recovery       Specialty (ongoing)
+```
 
-### `npm run build`
+- **IBM** — Cybersecurity Remediation Engineer *(Dec 2026–Present)* · containment, recovery and post-incident remediation; root-cause fixes that stop recurrence; security & risk assessments and threat modeling; detection/prevention tooling.
+- **NETS** — Cybersecurity Engineer *(May 2025–Dec 2026)* · XDR, SIEM and PAM for payments infrastructure; Tenable Nessus vulnerability management; Amazon Security Lake + ELK correlation.
+- **DBS Bank** — Developer → Application Security *(Jul 2022–Aug 2024)* · built Cards & Cashline for Internet/Mobile Banking, then secured it: OWASP Top 10, secure SDLC, MAS TRM, OAuth token-theft PoCs with token binding & request signing.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 🛠️ Featured builds
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+| Project | What it does | Status |
+|---|---|---|
+| 🛡️ **[SentinelKit](https://github.com/sujithnavva/sentinelkit)** | Flagship zero-dependency Python security toolkit — header scoring, brute-force log detection, secrets scanning, unified risk score & reports. 14-day build, Day 5 · 51 tests passing | 🚧 In development — live repo |
+| 🔎 **[header-shield](https://github.com/sujithnavva/header-shield)** | Scores your site's HTTP security headers and explains every gap in plain English | ✅ Live |
+| 📜 **[log-sentinel](https://github.com/sujithnavva/log-sentinel)** | Spots brute-force patterns hiding in auth logs — severity, allowlist, possible-compromise flag | ✅ Live |
+| 🧹 **[secrets-sweep](https://github.com/sujithnavva/secrets-sweep)** | Scans for leaked keys/tokens before you ship — redacted output, so the scan never becomes the leak | ✅ Live |
+| 🌐 **[Portfolio](https://sujithnavva.github.io/sujith.me/)** | Cinematic Apple-style site: opening sequence, logo carousels, full résumé + downloadable PDF | ✅ Live |
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 🧰 Arsenal
 
-### `npm run eject`
+**Detection & Response**
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+![Trend Micro](https://img.shields.io/badge/Trend%20Micro%20Vision%20One-XDR-d71921?style=flat-square)
+![LogRhythm](https://img.shields.io/badge/LogRhythm-SIEM-0d2138?style=flat-square)
+![Elastic](https://img.shields.io/badge/ELK%20Stack-005571?style=flat-square&logo=elasticsearch&logoColor=white)
+![MITRE ATT&CK](https://img.shields.io/badge/MITRE-ATT%26CK-b91c1c?style=flat-square)
+![Tenable](https://img.shields.io/badge/Tenable-Nessus-0ea5e9?style=flat-square)
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+**Identity & PAM**
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+![BeyondTrust](https://img.shields.io/badge/BeyondTrust-PAM-1e3a5f?style=flat-square)
+![CyberArk](https://img.shields.io/badge/CyberArk-2563eb?style=flat-square)
+![AWS IAM](https://img.shields.io/badge/AWS-IAM-ff9900?style=flat-square&logo=amazonaws&logoColor=white)
+![Zero Trust](https://img.shields.io/badge/Zero-Trust-34d399?style=flat-square)
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+**AppSec & Forensics**
 
-## Learn More
+![OWASP](https://img.shields.io/badge/OWASP-Top%2010-000000?style=flat-square&logo=owasp&logoColor=white)
+![API Security](https://img.shields.io/badge/API-Security-7c3aed?style=flat-square)
+![IDA Pro](https://img.shields.io/badge/IDA-Pro-374151?style=flat-square)
+![Malware Analysis](https://img.shields.io/badge/Malware-Analysis-991b1b?style=flat-square)
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+**Cloud & Infra**
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+![AWS](https://img.shields.io/badge/AWS-Security%20Lake%20%2B%20Macie-232f3e?style=flat-square&logo=amazonaws&logoColor=ff9900)
+![Azure](https://img.shields.io/badge/Azure-0078d4?style=flat-square&logo=microsoftazure&logoColor=white)
+![GCP](https://img.shields.io/badge/GCP-4285f4?style=flat-square&logo=googlecloud&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ed?style=flat-square&logo=docker&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-d24939?style=flat-square&logo=jenkins&logoColor=white)
 
-### Code Splitting
+**Languages**
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+![Python](https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ed8b00?style=flat-square&logo=openjdk&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61dafb)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391fe?style=flat-square&logo=powershell&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-121011?style=flat-square&logo=gnubash&logoColor=white)
 
-### Analyzing the Bundle Size
+**Compliance** · ISO 27001 · MAS TRM · PCI DSS · SOX
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+## 🎓 Education & certification
 
-### Making a Progressive Web App
+- **MSc in Cybersecurity** — Nanyang Technological University *(2024–2026)*
+- **BTech in Computer Science** — SRM Institute of Science and Technology *(2018–2022)*
+- **AWS Certified Security – Specialty** — in progress
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## 📈 Telemetry
 
-### Advanced Configuration
+<div align="center">
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=sujithnavva&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050a14" alt="GitHub stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sujithnavva&layout=compact&theme=tokyonight&hide_border=true&bg_color=050a14" alt="Top languages"/>
 
-### Deployment
+<img src="https://streak-stats.demolab.com?user=sujithnavva&theme=tokyonight&hide_border=true&background=050a14" alt="Contribution streak"/>
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sujithnavva/sujithnavva/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sujithnavva/sujithnavva/output/github-contribution-grid-snake.svg"/>
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/sujithnavva/sujithnavva/output/github-contribution-grid-snake.svg"/>
+</picture>
 
-### `npm run build` fails to minify
+</div>
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
->>>>>>> 36353fd (Initialize project using Create React App)
+---
+
+<div align="center">
+
+> **Attackers only need to be right once. I build the layers that make sure once isn't enough.**
+
+`$ ./connect --linkedin --portfolio --email` · Singapore 🇸🇬
+
+</div>
